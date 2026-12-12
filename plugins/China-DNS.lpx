@@ -2,9 +2,9 @@
 #!desc = 完整 CN 域名使用阿里 DoH；其他域名沿用主配置 DNS。只含 Host，不修改规则或插件。
 #!author = ccc592
 #!homepage = https://github.com/ccc592/loon-dns-rules
-#!date = 2026-12-11
+#!date = 2026-12-12
 # Source: https://github.com/MetaCubeX/meta-rules-dat
-# Source revision: 3acd6e891eec507cd083bcc0753b16fb78f130c7
+# Source revision: 8600f4938937951c63ab77764e067cc0254ba858
 # License: GPL-3.0; see LICENSE and README.md for attribution.
 
 [Host]
