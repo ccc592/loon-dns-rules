@@ -1,13 +1,13 @@
 {
   "upstream_repository": "MetaCubeX/meta-rules-dat",
-  "upstream_revision": "fa9e75a7bee7fd9785e72cb6ecae4066373c3240",
+  "upstream_revision": "ab6b1e7b298350bc45f9cbcb318b98ea392749fe",
   "upstream_path": "geo/geosite/cn.list",
   "source_sha256": "703c706f925afa756a404136ce2cbea856763969d241280ce55345519dc9332f",
   "source_cn_suffix_count": 110177,
   "excluded_cn_suffix_count": 1,
   "cn_suffix_count": 110176,
   "host_mapping_count": 220352,
-  "plugin_sha256": "5ec2e61b4f8e283d385263364cc651be00975d252ae0077fba0a9bab9424017d",
+  "plugin_sha256": "493419b3b5fac647605336352eba9bc8ece251e37fe5698663470238ae318afb",
   "plugin_size_bytes": 11160272,
   "domestic_samples_checked": [
     "baidu.com",
